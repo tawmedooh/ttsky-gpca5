@@ -1,5 +1,4 @@
  /*
-  * Copyright (c) 2026 Amar Zecevic
   * SPDX-License-Identifier: Apache-2.0
   *
   * ECE 5960 Final Project - GPCA5 adaptation by Tawfeek Alawy
