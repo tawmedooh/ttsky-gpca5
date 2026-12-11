@@ -1,4 +1,3 @@
-# SPDX-FileCopyrightText: © 2026 Amar Zecevic
 # SPDX-License-Identifier: Apache-2.0
 # cocotb testbench for the 5-row pipeline cellular array behind the serial wrapper.
 # Shifts each operation in through ui[1..3], reads {F, S} back through uo[0..3] and
