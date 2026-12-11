@@ -12,4 +12,4 @@ None. This project uses RTL and gate-level simulation and generates a SKY130A la
 
 ## Credits
 
-Generic PipelineArray RTL by Bhupinder Mavi. Serial wrapper and test adapted from the ECE 5960 Assignment 22 reference by Amar Zecevic.
+Generic PipelineArray RTL by Bhupinder Mavi. Serial wrapper and test adapted from the ECE 5960 Assignment 22 reference.
